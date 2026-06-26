@@ -1,0 +1,2 @@
+Paste logs.
+Read easier.
